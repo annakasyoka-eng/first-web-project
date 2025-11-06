@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Hobby</title>
+
+    <style>
+     .skeleton
+      {
+       margin: 20px auto;
+        max-width: 500px;
+        background: peachpuff;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      body
+      {
+        background: pink;
+      }
+
+      img
+      {
+        max-width: 100%;
+      }
+
+      h1
+      {
+        text-align: center;
+      }
+
+      .theme
+      {
+        display: block;
+        background: black;
+        font-size: 18px;
+        border-radius: 5px;
+        color: white;
+        margin: 0 auto;
+        transition: 200ms ease;
+      }
+
+      .theme:hover
+      {
+        cursor: pointer;
+        background: white;
+        color: black;
+      }
+
+      .first-picture
+      {
+       border-radius: 10px;
+       transition:all 150ms ease-in-out;
+      }
+
+      .first-picture:hover
+      {
+        filter: contrast(70%);
+        transform: scale(1.1);
+      }
+
+      .columns
+      {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-gap: 10px;
+        margin: 15px auto;
+      }
+    
+     .columns img
+      {
+        border-radius: 7px;
+        border: 1px solid black;
+        transition: all 150ms ease-in-out;
+        object-fit: cover;
+      }
+
+      .columns img:hover
+      {
+        transform: scale(1.2);
+        cursor: pointer;
+      }
+
+      button
+      {
+        display: block;
+        margin: 0 auto;
+        font-size: 17px;
+        border: 2px solid peachpuff;
+        background: white;
+        border-radius: 9px;
+        transition: all 150ms ease-in-out ;
+      }
+
+      button:hover
+      {
+        background: palevioletred;
+        cursor: pointer;
+      }
+
+     footer
+     {
+        text-align: center;
+        font-size: 20px;
+        font-weight: bold;
+     }
+
+     .dark{
+        background-color: black;
+        color: white;
+      }
+
+      .dark .skeleton
+      {
+        background: rgba(255, 255, 255, 0.3) ;
+      }
+      
+      .dark button:hover
+      {
+       background: grey;
+      }
+
+    </style>
+
+</head>
+
+<body>
+
+   <button class="theme">Change Theme</button>
+
+   <div class="skeleton">
+
+   <h1>What is Painting</h1> 
+
+   <p>
+    Humans have found many ways to express themselves over the years,
+     and visual art painting stands high on the list. 
+     Painting is important because it is a way that we can express our ideas and emotions.
+     Painting also offers many benefits from developing creativity and improving various skills to helping support emotional well-being.
+   </p>
+    
+     <a href="https://www.bing.com/search?qs=LT&pq=painting+wiki&sk=CSYN1&sc=9-13&pglt=299&q=painting+wikipedia&cvid=cd9b70d91a93471da493f1e8363941a7&gs_lcrp=EgRlZGdlKgcIABAAGPkHMgcIABAAGPkHMgYIARBFGDkyBggCEAAYQDIGCAMQABhAMgYIBBAAGEAyBggFEAAYQDIGCAYQABhAMgYIBxAAGEDSAQkxMDYyM2owajGoAgiwAgE&FORM=ANNTA1&PC=U531">
+   
+   <img 
+
+      src="https://artincontext.org/wp-content/uploads/2023/03/Visual-Art-Painting-Styles.avif"
+      alt="Woman Painting"
+      class="first-picture">
+
+    </a>
+
+  <div class="columns"> 
+
+   <img
+
+    src="https://artincontext.org/wp-content/uploads/2023/03/Ancient-Visual-Art-Painting.avif" 
+     alt="Painting">
+
+   <img 
+
+    src="https://tse1.explicit.bing.net/th/id/OIF.mOwRb5FTZIz1P2kEcz1CGA?rs=1&pid=ImgDetMain&o=7&rm=3" 
+    alt="Bunny Painting">
+
+   <img
+
+    src="https://tse1.mm.bing.net/th/id/OIP.bM_Xy3LTExuE-2PY7QaMKAHaJV?w=720&h=908&rs=1&pid=ImgDetMain&o=7&rm=3"
+     alt="Painting">
+
+   <img
+
+    src="https://tse4.mm.bing.net/th/id/OIP.XOf5BbOjpOagh063IV5SsQHaJ4?rs=1&pid=ImgDetMain&o=7&rm=3" 
+     alt="Painting of a woman">
+
+  </div>
+
+   <h3>Painting is a significant form of visual art that involves applying pigment to a surface, 
+    allowing for the expression of ideas, emotions, and aesthetics.</h3>
+
+  <button id="hobbyButton">Tell Me Your Hobby</button>
+
+ </div>
+
+ <footer>Coded with love by Kasyoka</footer>
+
+<script>
+
+   function changeTheme(){
+    let body = document.querySelector("body");
+
+    if (body.classList.contains("dark")){
+      body.classList.remove("dark");
+    } else {
+      body.classList.add("dark");
+    }   }
+
+let themeButton = document.querySelector("button");
+
+themeButton.addEventListener("click", changeTheme);
+
+function hobbyButton()
+{
+  let hobby = prompt("What is your favourite hobby?");
+  
+  if (hobby && hobby.toLowerCase() === "painting") 
+    {alert ("Painting is such a calming and creative hobby.");}
+     else if (hobby) 
+    {alert(`${hobby} sounds fun! But painting is a great way to relax and improve focus. You should try it sometime!`);}
+     else 
+     { alert ("You didn't tell me your hobby!");}  
+}
+
+     const button =document.getElementById("hobbyButton");
+     button.addEventListener("click", hobbyButton);
+
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
